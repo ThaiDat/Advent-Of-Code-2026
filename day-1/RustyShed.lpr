@@ -16,6 +16,7 @@ var
 
 begin
   fileName := ParamStr(1);
+
   Assign(inputFile, fileName);
   Reset(inputFile);
   buckets := specialize TDictionary<UInt32, UInt32>.Create;
@@ -27,6 +28,7 @@ begin
     else
       buckets.Add(id, 1);
   end;
+  Close(inputFile);
 
   top1.Value := 0;
   top2.Value := 0;
