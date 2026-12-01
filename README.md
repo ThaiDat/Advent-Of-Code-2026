@@ -1,2 +1,3 @@
-# Advent-Of-Code-2026
-Solutions and notes for Advent of Code 2026.
+# Advent of Code 2026
+
+My solutions for [Advent of Code 2026](https://adventofcode.com/2026), a collection of programming puzzles released throughout December.
