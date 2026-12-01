@@ -5,9 +5,12 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), a collect
 ## Programming Language
 
 Pascal 3.2.2
+
 Lazarus IDE 4.8
 
 I choose Pascal because it is my first and favorite programming language. It is also a good language to solve programming puzzle.
+
+I'm taking on this challenge for fun and to revisit a language that brings back happy memories.
 
 ## Run
 
