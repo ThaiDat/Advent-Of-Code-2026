@@ -1,0 +1,5 @@
+*.lps
+*/lib/
+*/backup/
+*/input.txt
+*.exe
