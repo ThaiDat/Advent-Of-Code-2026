@@ -81,7 +81,7 @@ begin
   begin
     if buckets[i] > 0 then
     begin
-      totalDistance += 5 - skip + (buckets[i] - 1) * 6;
+      totalDistance += CNumInstructions - 1 - skip + (buckets[i] - 1) * 6;
       skip := 0;
     end
     else
