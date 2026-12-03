@@ -26,3 +26,4 @@ Run `measure.sh` to measure runtimes on my machine. Results may vary depending o
 |-----|-----------|
 | 1   | 130       |
 | 2   | 119       |
+| 3   | 142       |
